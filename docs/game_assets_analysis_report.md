@@ -1,5 +1,42 @@
-# Game Assets Analysis
+# گزارش فنی دارایی‌های بازی
 
-The full Persian technical analysis report is attached in the conversation as `game_assets_analysis_report.md`. This repository document is a placeholder for the report; the original assets archive has not yet been uploaded.
+این گزارش خلاصه‌ای از بررسی آرشیو ورودی `assets.zip` است. این آرشیو در محیط کاری شامل ۱۱۵۰ فایل و حدود ۱۰۵ مگابایت داده است. **خود آرشیو و فایل‌های باینری هنوز در این مخزن بارگذاری نشده‌اند.**
 
-Source archive: `assets.zip` (1150 files; approximately 105 MB).
+## ساختار فایل‌ها
+- `assets/data/`: داده‌های مراحل، مأموریت‌ها، رویدادها، برخوردها، آرنا و قوانین.
+- `assets/images-hd/gfx/`: تصاویر HD شخصیت‌ها، محیط‌ها، اشیا، رابط کاربری، نقشه جهان و میان‌پرده‌ها.
+- `assets/lua/`: اسکریپت‌های تعامل با اشیاء و محیط.
+- `assets/shaders/`: شیدرهای گرافیکی.
+- `assets/l10n/`: متن‌ها و ترجمه‌های چندزبانه.
+
+## آمار پسوندها
+| نوع | تعداد |
+|---|---:|
+| PNG | 411 |
+| atlas | 206 |
+| JSON | 203 |
+| XML | 157 |
+| Lua | 43 |
+| frag | 32 |
+| vert | 32 |
+| CSV | 26 |
+| strings | 9 |
+| سایر | 31 |
+
+## سیستم‌ها و محتوای قابل مشاهده
+- نقشه جهان و مناطق: Order Fortress، Henleigh’s Hope، Henleigh’s Graveyard، Henleigh’s Crypt، Ishaldur Tower، Karlahan Depths، Hartweir Forest، Evershire Crypt، Winter Watch، Mountainpass و Blaskogar Temple.
+- زنجیره‌های مأموریت: Fortress Tutorial، Henleigh’s Hope، Playing With Fire، Into The Depths و In Face of Cold Death.
+- انواع هدف مأموریت شامل حرکت به مختصات، شکست دشمنان، پایان گفتگو، مشاهده هدف، انتظار، تعامل با HUD، نزدیک‌شدن به واحد، بررسی global key و تکمیل مأموریت دیگر.
+- حالت‌های Arena: dungeon، graveyard، shadowlands، snow و village؛ همراه با جدول‌های برخورد و پاداش.
+- خانواده‌های تصویری واحدها شامل dark، light، neutral و random و نمونه‌هایی مانند alchemist، firemage، templar، cultist، undead، troll، dragon و necromancer.
+- محیط‌ها و tilesetها شامل village، forest، snow، water، stone، cave، crypta، fire، angel level و arena.
+- فایل‌های زبان: انگلیسی، آلمانی، اسپانیایی، فرانسوی، ژاپنی، کره‌ای، روسی، چینی ساده‌شده و چینی سنتی.
+
+## محدودیت‌های تحلیل
+- سورس کامل موتور و منطق اجرایی بازی در آرشیو به‌صورت آشکار دیده نشده است.
+- فایل باینری `level.dat` هنوز رمزگشایی نشده است.
+- وجود یک asset تصویری به‌تنهایی ثابت نمی‌کند که آن محتوا در نسخه نهایی یا همه مراحل استفاده شده باشد.
+- نام رسمی، نسخه و ناشر بازی از این آرشیو به‌طور قطعی اثبات نشده‌اند.
+
+## وضعیت انتقال به GitHub
+این فایل صرفاً گزارش خلاصه است. فایل‌های اصلی آرشیو هنوز در GitHub قرار نگرفته‌اند. اتصال فعلی GitHub مجوز نوشتن دارد، اما ابزار موجود برای انتقال انبوه پوشه‌ها و فایل‌های باینری محلی، مسیر مستقیم بارگذاری ۱۱۵۰ فایل را فراهم نمی‌کند. برای انتقال کامل باید از Git/Git LFS یا روش بارگذاری فایل‌ها از سمت دستگاه استفاده شود.
